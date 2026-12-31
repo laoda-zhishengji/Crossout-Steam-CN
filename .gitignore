@@ -1,0 +1,20 @@
+# Local backups & build outputs
+backup/
+dist/
+
+# Never commit copyrighted game archives or extracted game text
+*.pk2
+*.index
+*.bak
+*.tmp
+string.txt
+config.cfg
+datasources.txt
+language.blk
+user_config.xml
+
+# OS / Editor noise
+Thumbs.db
+desktop.ini
+.vscode/
+.vs/
